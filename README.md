@@ -4,14 +4,15 @@
 - Programming language hyperpolyglot
 - Current stacks: Flutter (Dart), Next.js (TypeScript, React), and .NET (C#)
 - Tooling for AI coding agents such as Claude Code and Codex
-
-[LinkedIn](https://www.linkedin.com/in/brackenspencer/)
+- [LinkedIn](https://www.linkedin.com/in/brackenspencer/)
 
 ## AI Coding Agents
 
-I use Claude Code and Codex CLI in my daily work, and I build skills and MCP servers for them. I also test how agents behave. I run them unattended against applications with planted defects and record what they get right and wrong.
+- Daily work in Claude Code and Codex CLI
+- Skills and MCP servers built for both
+- Agent testing: unattended runs against applications with planted defects, with a record of what each agent gets right and wrong
 
-Most of this work is in private repositories. It includes:
+### Private Projects
 
 - A developer tool for managing work across projects
 - An MCP server that gives agents a live debugging session inside a running application
@@ -19,7 +20,10 @@ Most of this work is in private repositories. It includes:
 
 ### Agent Skills
 
-These packages give coding agents guidance for specific languages, frameworks, and design principles. They follow the [Agent Skills](https://agentskills.io) open standard and install through [APM](https://github.com/microsoft/apm) into Claude Code, Codex, and OpenCode.
+- Guidance for specific languages, frameworks, and design principles
+- Standard: [Agent Skills](https://agentskills.io)
+- Installer: [APM](https://github.com/microsoft/apm)
+- Supported tools: Claude Code, Codex, and OpenCode
 
 | Package | Scope |
 |---------|-------|
@@ -35,7 +39,9 @@ These packages give coding agents guidance for specific languages, frameworks, a
 
 ### MCP Servers
 
-One of my MCP servers is public. [haiku-control-mcp](https://github.com/brackendev/haiku-control-mcp) runs commands, transfers files, and automates the user interface on a machine running the Haiku operating system.
+| Project | Description |
+|---------|-------------|
+| [haiku-control-mcp](https://github.com/brackendev/haiku-control-mcp) | Runs commands, transfers files, and automates the user interface on a machine running the Haiku operating system |
 
 ## Professional Experience
 
@@ -43,11 +49,16 @@ One of my MCP servers is public. [haiku-control-mcp](https://github.com/brackend
 
 *Director of Product, Frontend, and Mobile Development*
 
-I joined [Discotech](https://discotech.me) as its first non-founder employee. I now lead product, frontend, and mobile development, including the company's nightlife applications for the [web](https://app.discotech.me), [iOS](https://apps.apple.com/us/app/discotech-nightlife/id688089181), and [Android](https://play.google.com/store/apps/details?id=me.discotech). The web application is built with Next.js and deployed on Vercel. The iOS app averages 4.9 stars across more than 12,000 ratings. The Android app averages 4.9 stars across more than 2,000 reviews.
+- First non-founder employee at [Discotech](https://discotech.me)
+- Lead for product, frontend, and mobile development
+- [Web](https://app.discotech.me): Next.js, deployed on Vercel
+- [iOS](https://apps.apple.com/us/app/discotech-nightlife/id688089181): 4.9 stars across more than 12,000 ratings
+- [Android](https://play.google.com/store/apps/details?id=me.discotech): 4.9 stars across more than 2,000 reviews
 
 ### Consulting
 
-I provide software development consulting. Current client stacks include Flutter (Dart), Next.js (TypeScript, React), and .NET (C#, F#, ASP.NET).
+- Software development consulting
+- Current client stacks: Flutter (Dart), Next.js (TypeScript, React), and .NET (C#, F#, ASP.NET)
 
 ## Technical Skills
 
@@ -90,4 +101,4 @@ I provide software development consulting. Current client stacks include Flutter
 | [scikit-learn-Hy](https://github.com/brackendev/scikit-learn-Hy) | Machine learning examples using scikit-learn and Hy, a Lisp dialect that runs on Python |
 | [markdown-html](https://github.com/brackendev/markdown-html) | A Markdown and HTML converter built with ClojureScript and React ([live demo](https://markdown-html.netlify.app/)) |
 
-A complete list of projects is available on the [repositories page](https://github.com/brackendev?tab=repositories&type=source), along with my [Gists](https://gist.github.com/brackendev).
+[All repositories](https://github.com/brackendev?tab=repositories&type=source) | [Gists](https://gist.github.com/brackendev)
