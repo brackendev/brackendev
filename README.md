@@ -1,6 +1,9 @@
 # Bracken Spencer
 
-Director of Product, Frontend, and Mobile Development at [Discotech](https://discotech.me). I am a programming language hyperpolyglot. My current work spans Flutter (Dart), Next.js (TypeScript, React), and .NET (C#). I also build tooling for AI coding agents such as Claude Code and Codex.
+- Director of Product, Frontend, and Mobile Development at [Discotech](https://discotech.me)
+- Programming language hyperpolyglot
+- Current stacks: Flutter (Dart), Next.js (TypeScript, React), and .NET (C#)
+- Tooling for AI coding agents such as Claude Code and Codex
 
 [LinkedIn](https://www.linkedin.com/in/brackenspencer/)
 
@@ -22,9 +25,9 @@ These packages give coding agents guidance for specific languages, frameworks, a
 |---------|-------|
 | [code-lenses](https://github.com/brackendev/code-lenses) | Software design principles for code review and implementation, including grug brain, Tidy First?, and Parse Don't Validate |
 | [clojure-skills](https://github.com/brackendev/clojure-skills) | Shared Clojure guidance for `.clj`, `.cljs`, `.cljc`, and `.cljd` files. The other Clojure packages build on it. |
-| [clojure-jvm-skills](https://github.com/brackendev/clojure-jvm-skills) | Clojure on the JVM, including Java interop, software transactional memory, and the Clojure CLI workflow |
-| [clojurescript-skills](https://github.com/brackendev/clojurescript-skills) | ClojureScript, including JavaScript interop, externs inference, and macro stage separation |
-| [clojuredart-skills](https://github.com/brackendev/clojuredart-skills) | ClojureDart on Flutter, including Dart interop, type hints, and `cljd.flutter` directives |
+| [clojure-jvm-skills](https://github.com/brackendev/clojure-jvm-skills) | Clojure on the JVM, including Java interoperability, software transactional memory, and the Clojure CLI workflow |
+| [clojurescript-skills](https://github.com/brackendev/clojurescript-skills) | ClojureScript, including JavaScript interoperability, externs inference, and macro stage separation |
+| [clojuredart-skills](https://github.com/brackendev/clojuredart-skills) | ClojureDart on Flutter, including Dart interoperability, type hints, and `cljd.flutter` directives |
 | [babashka-skills](https://github.com/brackendev/babashka-skills) | Babashka scripting, including `babashka.process`, `bb.edn` tasks, pods, and packaging |
 | [electric-skills](https://github.com/brackendev/electric-skills) | The Electric v3 full-stack reactive framework, including code that moves between client and server |
 | [fulcro-skills](https://github.com/brackendev/fulcro-skills) | The Fulcro full-stack framework and its Pathom 3 server |
@@ -40,7 +43,7 @@ One of my MCP servers is public. [haiku-control-mcp](https://github.com/brackend
 
 *Director of Product, Frontend, and Mobile Development*
 
-I joined [Discotech](https://discotech.me) as its first non-founder employee and now lead product, frontend, and mobile development, including the company's nightlife applications for the [web](https://app.discotech.me), [iOS](https://apps.apple.com/us/app/discotech-nightlife/id688089181), and [Android](https://play.google.com/store/apps/details?id=me.discotech). The web application is built with Next.js and deployed on Vercel. The iOS app averages 4.9 stars across more than 12,000 ratings, and the Android app averages 4.9 stars across more than 2,000 reviews.
+I joined [Discotech](https://discotech.me) as its first non-founder employee. I now lead product, frontend, and mobile development, including the company's nightlife applications for the [web](https://app.discotech.me), [iOS](https://apps.apple.com/us/app/discotech-nightlife/id688089181), and [Android](https://play.google.com/store/apps/details?id=me.discotech). The web application is built with Next.js and deployed on Vercel. The iOS app averages 4.9 stars across more than 12,000 ratings. The Android app averages 4.9 stars across more than 2,000 reviews.
 
 ### Consulting
 
